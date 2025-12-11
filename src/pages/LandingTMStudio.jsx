@@ -33,7 +33,6 @@ function LandingTMStudioComponent() {
     ],
     3: [
       "/Projetos/ProjetoRB/img1.png",
-      "/Projetos/ProjetoRB/img1.png",
       "/Projetos/ProjetoRB/img2.png",
       "/Projetos/ProjetoRB/img3.png",
       "/Projetos/ProjetoRB/img4.png",
@@ -94,8 +93,8 @@ function LandingTMStudioComponent() {
       {/* Navbar */}
       <nav className="fixed top-0 left-0 w-full px-4 py-3 bg-pastel-yellow/80 backdrop-blur-md shadow-sm flex items-center justify-between z-20">
         <h1 className="flex items-baseline space-x-3" style={{ fontFamily: "Alex Brush, cursive" }}>
-          <span className="text-3xl md:text-5xl text-[#B4D8B3]">TM Studio</span>
-          <span className="text-sm md:text-lg font-sans text-gray-800">de Arquitetura</span>
+          <span className="text-3xl md:text-5xl text-[#B4D8B3]">TM</span>
+          <span className="text-sm md:text-lg font-sans text-gray-800">Studio de Arquitetura</span>
         </h1>
 
         <button className="md:hidden" onClick={() => setOpen(!open)} aria-label="Abrir menu">
